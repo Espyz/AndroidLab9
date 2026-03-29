@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocalApp</string>
+    <string name="title">Culinary Assistant</string>
+    <string name="breakfast">Breakfast</string>
+    <string name="lunch">Lunch</string>
+    <string name="dinner">Dinner</string>
+    <string name="ru_lan">Russian</string>
+    <string name="en_lan">English</string>
+    <string name="de_lan">German</string>
+
+    <string name="pancakes">Pancakes</string>
+    <string name="recept_d">1. break eggs into a bowl, add salt and sugar. Mix with a whisk until smooth (no need to beat). 2. Pour 200 ml of milk into the eggs. Stir. 3. Add all the flour. Mix until smooth. The consistency of the dough will be like thick sour cream. 4. Pour in the remaining milk, mix. The dough should turn out to be liquid, easily poured. 5. Pour vegetable oil into the dough. Stir. 6. Let the dough stand for 15–20 minutes. 7. Heat the pancake pan well (preferably cast iron) and grease it with a thin layer of vegetable oil. 8. Pour half a ladle of dough into the center of the pan (depending on the diameter of the pan and the size of the ladle). Immediately spread the dough out quickly in a thin layer, turning the pan. 9. Fry pancakes over a fire above average. When the edges of the pancake begin to blush slightly, give them a wide shoulder and gently turn the pancake to the other side. It is convenient to do this with your hands - thin pancakes at the edges are not hot. 10. Put the ready-made pancakes on a plate and grease with melted butter. </string>
+
+    <string name="pelmeni">Dumplings</string>
+    <string name="recept_pel">1. Knead the dough - flour, salt, water. Give rest. 2. Twist the meat - beef, pork, onions. 3. Make dumplings. 4. Boil in boiling water. 5. Add oil. </string>
+
+    <string name="fetuchini"> Chicken and mushroom fetuchini </string>
+    <string name="recept_fe">1. Fry onions, mushrooms. 2. Pour cream, wipe. 3. Boil the fetuccini until al-dente. 4. Add pasta to sauce. 5. Mix. </string>
+
+    <string name="back">Back</string>
+</resources>

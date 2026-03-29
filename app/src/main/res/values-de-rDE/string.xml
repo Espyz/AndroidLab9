@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LocalApp</string>
+    <string name="title">Kulinarischer Assistent</string>
+    <string name="breakfast">Frühstück</string>
+    <string name="lunch">Mittagessen</string>
+    <string name="dinner">Abendessen</string>
+    <string name="ru_lan">Russisch</string>
+    <string name="en_lan">Englisch</string>
+    <string name="de_lan">Deutsch</string>
+
+    <string name="pancakes">Pfannkuchen</string>
+    <string name="recept_d">1. In einer Schüssel die Eier zerbrechen, Salz und Zucker hinzufügen. Mit einem Schneebesen bis zur Homogenität rühren (nicht schlagen). 2. Gießen Sie 200 ml Milch in die Eier. Umrühren. 3. Fügen Sie das ganze Mehl hinzu. Rühren bis zur Homogenität. Je nach Konsistenz wird der Teig wie dicke saure Sahne sein. 4. Restliche Milch einfüllen, umrühren. Der Teig sollte flüssig und leicht gießbar sein. 5. Gießen Sie Pflanzenöl in den Teig. Umrühren. 6. Lassen Sie den Teig 15–20 Minuten stehen. 7. Es ist gut, die Pfannkuchenpfanne (vorzugsweise Gusseisen) aufzuwärmen und mit einer dünnen Schicht Pflanzenöl zu schmieren. 8. Gießen Sie die Hälfte der Teigkelle in die Mitte der Pfanne (abhängig vom Durchmesser der Pfanne und der Größe der Pfanne). Verteilen Sie den Teig sofort in einer dünnen Schicht, indem Sie die Pfanne drehen. 9. Braten Sie Pfannkuchen über dem Feuer über dem Durchschnitt. Wenn die Ränder des Pfannkuchens leicht erröten, legen Sie sie mit einem breiten Spatel auf und drehen Sie den Pfannkuchen vorsichtig auf die andere Seite. Es ist bequem, mit den Händen zu tun - dünne Pfannkuchen an den Rändern sind nicht heiß. 10. Fertige Pfannkuchen auf einen Teller legen und mit geschmolzener Butter schmieren.</string>
+
+    <string name="pelmeni">Pelmeni</string>
+    <string name="recept_pel">1. Kneten Sie den Teig - Mehl, Salz, Wasser. Ausruhen lassen. 2. Verdrehen Sie das Fleisch - Rindfleisch, Schweinefleisch, Zwiebeln. 3. Knödel blind machen. 4. In kochendem Wasser kochen. 5. Öl hinzufügen.</string>
+
+    <string name="fetuchini">Fetuchini mit Huhn und Pilzen</string>
+    <string name="recept_fe">1. Braten Sie Zwiebeln, Pilze. 2. Sahne einfüllen, abtupfen. 3. Fetuchini bis zum Zustand al-dente kochen. 4. Fügen Sie die Paste zur Sauce hinzu. 5. Umrühren.</string>
+
+    <string name="back">Rückwärts</string>
+</resources>
