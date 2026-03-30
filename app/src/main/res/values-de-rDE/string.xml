@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">LocalApp</string>
     <string name="title">Kulinarischer Assistent</string>
     <string name="breakfast">Frühstück</string>
     <string name="lunch">Mittagessen</string>
@@ -19,4 +18,8 @@
     <string name="recept_fe">1. Braten Sie Zwiebeln, Pilze. 2. Sahne einfüllen, abtupfen. 3. Fetuchini bis zum Zustand al-dente kochen. 4. Fügen Sie die Paste zur Sauce hinzu. 5. Umrühren.</string>
 
     <string name="back">Rückwärts</string>
+
+    <string name="title_timer">Zeit zum Kochen von Wasser:</string>
+    <string name="timer_boiler">Zeit zum Kochen der Knödel:</string>
+    <string name="timer_frying">Einseitig gebraten:</string>
 </resources>

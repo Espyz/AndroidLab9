@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">LocalApp</string>
+    <string name="app_name" translatable="false">LocalApp</string>
     <string name="title">Кулинарный помощник</string>
     <string name="breakfast">Завтрак</string>
     <string name="lunch">Обед</string>
@@ -19,4 +19,7 @@
 
     <string name="back">Назад</string>
 
+    <string name="title_timer">Время закипания воды:</string>
+    <string name="timer_boiler">Время варки пельменей:</string>
+    <string name="timer_frying">Время жарки с одной стороны:</string>
 </resources>
